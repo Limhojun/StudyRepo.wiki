@@ -1,11 +1,17 @@
 # mago3djs
 
 ## 1. mago3djs란?
-mago3d 웹 GIS 플랫폼을 이용한 다중 블록 가시화(3D) 시스템 개발
+웹 GIS 플랫폼(Cesium...)을 이용한 다중 블록 가시화(3D) 시스템
 ## 2. mago3djs 주요 특징/서비스
+- 카메라 고도를 기준으로 LOD (Level-of-Detail)를 적용하는 렌더링 기법
+  - 높은 고도 (ROI 넓음, Detail Level 낮음)<br>
+  <img src = "http://i.imgur.com/3URMicL.jpg" width ="300">
 
+  - 낮은 고도 (ROI 협소, Detail Level 높음)<br>
+  <img src = "http://i.imgur.com/wXMOEym.jpg" width = "300">
 ## 3. mago3djs 아키텍처
-<img src = "http://i.imgur.com/MSNORUG.png" width="400"; text-align : center>
+<img src = "http://i.imgur.com/MSNORUG.png" width="400">
+
 #### 3.1 mago3djs
 - REST API : 3d data 송수신 API
 - Data Structure : 3d data를 담고 관리하는 container
@@ -14,7 +20,6 @@ mago3d 웹 GIS 플랫폼을 이용한 다중 블록 가시화(3D) 시스템 개�
 - Renderer : 최종 3d data 가시화
 
 #### 3.2 Cesium
-
 - Connector : Cesium이 mago3D가 다루는 데이터를 취급할 수 있게 삽입된 pipeline
 
 -----------
