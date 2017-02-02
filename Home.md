@@ -9,6 +9,7 @@
 
   - 낮은 고도 (ROI 협소, Detail Level 높음)<br>
   <img src = "http://i.imgur.com/wXMOEym.jpg" width = "300">
+
 ## 3. mago3djs 아키텍처
 <img src = "http://i.imgur.com/MSNORUG.png" width="400">
 
